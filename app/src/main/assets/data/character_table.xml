@@ -1,0 +1,77 @@
+<character_table>
+    <!-- 各タグ名は変更不可。属性、値は変更可能です。 -->
+	<!-- main : メインキャラとして使用するキャラクターのデータxmlを指定 -->
+	<!-- rare : レアキャラとして使用するキャラクターのデータxmlを指定 -->
+	<!-- レアキャラは１日１回、５分間だけ登場する（いつの５分間かはランダム） -->
+	<!-- guest : ゲストキャラとして使用するキャラクターのデータxmlを指定 -->
+	<!-- name属性には下の年間登場リストで使用する名前を指定 -->
+	<main>nagisa.xml</main>
+	<rare>fuko.xml</rare>
+	<guest name="guest1">akio.xml</guest>
+	<guest name="guest2">sanae.xml</guest>
+
+	<!-- ゲストキャラの登場する日を定義する -->
+	<!-- 年間の登場予定日を月ごとに定義する -->
+	<!-- １日に登場できるのは１キャラのみ -->
+	<!-- 記入のない日は上記でmainに指定したキャラクターが登場する -->
+	<Jan>
+		<day num="10">guest1</day>
+		<day num="2">guest2</day>
+		<day num="21">guest2</day>
+	</Jan>
+	<Feb>
+		<day num="15">guest1</day>
+		<day num="2">guest2</day>
+		<day num="25">guest2</day>
+	</Feb>
+	<Mar>
+		<day num="16">guest1</day>
+		<day num="3">guest2</day>
+		<day num="22">guest2</day>
+	</Mar>
+	<Apr>
+		<day num="17">guest1</day>
+		<day num="4">guest2</day>
+		<day num="23">guest2</day>
+	</Apr>
+	<May>
+		<day num="18">guest1</day>
+		<day num="5">guest2</day>
+		<day num="24">guest2</day>
+	</May>
+	<Jun>
+		<day num="19">guest1</day>
+		<day num="6">guest2</day>
+		<day num="25">guest2</day>
+	</Jun>
+	<Jul>
+		<day num="12">guest1</day>
+		<day num="7">guest2</day>
+		<day num="26">guest2</day>
+	</Jul>
+	<Aug>
+		<day num="14">guest1</day>
+		<day num="8">guest2</day>
+		<day num="27">guest2</day>
+	</Aug>
+	<Sep>
+		<day num="13">guest1</day>
+		<day num="9">guest2</day>
+		<day num="28">guest2</day>
+	</Sep>
+	<Oct>
+		<day num="12">guest1</day>
+		<day num="5">guest2</day>
+		<day num="30">guest2</day>
+	</Oct>
+	<Nov>
+		<day num="11">guest1</day>
+		<day num="13">guest2</day>
+		<day num="21">guest2</day>
+	</Nov>
+	<Dec>
+		<day num="15">guest1</day>
+		<day num="11">guest2</day>
+		<day num="20">guest2</day>
+	</Dec>
+</character_table>

@@ -1,0 +1,61 @@
+plugins {
+    id "com.android.application"
+}
+
+configurations {
+    legacyDexTools
+}
+
+dependencies {
+    legacyDexTools "com.android.tools.smali:smali:3.0.9"
+    legacyDexTools "com.android.tools.smali:smali-baksmali:3.0.9"
+}
+
+android {
+    namespace "jp.co.prot.wallpaper.nagisa"
+    compileSdk 37
+    buildToolsVersion "36.0.0"
+
+    defaultConfig {
+        applicationId "jp.co.prot.wallpaper.nagisa"
+        minSdk 7
+        targetSdk 37
+        versionCode 8
+        versionName "1.7"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+tasks.register("buildLegacyDebug", Exec) {
+    group = "build"
+    description = "Builds and packages the API 37 APK while retaining the original app resources, assets, and license code."
+    dependsOn("assembleDebug")
+    def builtApk = layout.buildDirectory.file("outputs/apk/debug/app-debug.apk").get().asFile
+    def outputApk = layout.buildDirectory.file("outputs/apk/debug/nagisa-api37-debug.apk").get().asFile
+    def sdkProperties = new Properties()
+    rootProject.file("local.properties").withReader("UTF-8") { reader -> sdkProperties.load(reader) }
+    def sdkDir = new File(sdkProperties.getProperty("sdk.dir"))
+    commandLine "python3",
+            rootProject.file("tools/package_legacy_apk.py").absolutePath,
+            "--built-apk", builtApk.absolutePath,
+            "--original-apk", rootProject.file("jp.co.prot.wallpaper.nagisa.apk").absolutePath,
+            "--output-apk", outputApk.absolutePath,
+            "--sdk-dir", sdkDir.absolutePath,
+            "--smali-classpath", configurations.legacyDexTools.asPath
+    doLast {
+        println("Installable APK: ${outputApk}")
+    }
+}

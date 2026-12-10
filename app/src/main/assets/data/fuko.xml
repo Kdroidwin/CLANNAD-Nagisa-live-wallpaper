@@ -1,0 +1,51 @@
+<character name="fuko">
+	<drawpoint>
+		<x>20</x>
+		<y>310</y>
+	</drawpoint>
+	<imagefolder>fuko</imagefolder>
+	<timezone name="earlymorning">
+		<full>f001a.png</full>
+		<much>f002a.png</much>
+		<little>f003a.png</little>
+		<low>f004a.png</low>
+	</timezone>
+	<timezone name="morning">
+		<full>f001a.png</full>
+		<much>f002a.png</much>
+		<little>f003a.png</little>
+		<low>f004a.png</low>
+	</timezone>
+	<timezone name="noon">
+		<full>f001a.png</full>
+		<much>f002a.png</much>
+		<little>f003a.png</little>
+		<low>f004a.png</low>
+	</timezone>
+	<!--
+		<timezone name="evening">
+			<full>f001b.png</full>
+			<much>f002b.png</much>
+			<little>f003b.png</little>
+			<low>f004b.png</low>
+		</timezone>
+		<timezone name="night">
+			<full>f001c.png</full>
+			<much>f002c.png</much>
+			<little>f003c.png</little>
+			<low>f004c.png</low>
+		</timezone>
+		<timezone name="midnight">
+			<full>f001c.png</full>
+			<much>f002c.png</much>
+			<little>f003c.png</little>
+			<low>f004c.png</low>
+		</timezone>
+		<timezone name="midnight_2">
+		    <full>f001c.png</full>
+			<much>f002c.png</much>
+			<little>f003c.png</little>
+			<low>f004c.png</low>
+		</timezone>
+	-->
+</character>

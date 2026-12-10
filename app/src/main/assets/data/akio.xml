@@ -1,0 +1,49 @@
+<character name="akio">
+	<drawpoint>
+		<x>0</x>
+		<y>130</y>
+	</drawpoint>
+	<imagefolder>akio</imagefolder>
+	<timezone name="earlymorning">
+		<full>a001a.png</full>
+		<much>a002a.png</much>
+		<little>a003a.png</little>
+		<low>a004a.png</low>
+	</timezone>
+	<timezone name="morning">
+		<full>a001a.png</full>
+		<much>a002a.png</much>
+		<little>a003a.png</little>
+		<low>a004a.png</low>
+	</timezone>
+	<timezone name="noon">
+		<full>a001a.png</full>
+		<much>a002a.png</much>
+		<little>a003a.png</little>
+		<low>a004a.png</low>
+	</timezone>
+	<timezone name="evening">
+		<full>a001b.png</full>
+		<much>a002b.png</much>
+		<little>a003b.png</little>
+		<low>a004b.png</low>
+	</timezone>
+	<timezone name="night">
+		<full>a001c.png</full>
+		<much>a002c.png</much>
+		<little>a003c.png</little>
+		<low>a004c.png</low>
+	</timezone>
+	<timezone name="midnight">
+		<full>a001c.png</full>
+		<much>a002c.png</much>
+		<little>a003c.png</little>
+		<low>a004c.png</low>
+	</timezone>
+	<timezone name="midnight_2">
+		<full>a001a.png</full>
+		<much>a002a.png</much>
+		<little>a003a.png</little>
+		<low>a004a.png</low>
+	</timezone>
+</character>

@@ -1,0 +1,63 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="com.android.vending" />
+    </queries>
+
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE" />
+    <uses-feature android:name="android.software.live_wallpaper" android:required="false" />
+
+    <application
+        android:name=".NagisaApplication"
+        android:allowBackup="false"
+        android:icon="@drawable/icon"
+        android:label="CLANNAD「古河渚」ライブ壁紙"
+        android:resizeableActivity="true">
+
+        <activity
+            android:name=".InAppHomeActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="true"
+            android:label="CLANNAD「古河渚」ライブ壁紙"
+            android:theme="@android:style/Theme.Black.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".NagisaWallpaperService"
+            android:exported="true"
+            android:label="CLANNAD「古河渚」ライブ壁紙"
+            android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/wallpaper" />
+        </service>
+
+        <activity
+            android:name="jp.co.prot.livewplib.settings.WallpaperSettings"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:theme="@android:style/Theme.Black.NoTitleBar" />
+        <activity
+            android:name="jp.co.prot.livewplib.settings.ClockPositionActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:windowNoTitle="true" />
+        <activity
+            android:name="jp.co.prot.livewplib.license.GooglePlayLicenseActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:theme="@android:style/Theme.Black.NoTitleBar"
+            android:windowNoTitle="true" />
+    </application>
+</manifest>

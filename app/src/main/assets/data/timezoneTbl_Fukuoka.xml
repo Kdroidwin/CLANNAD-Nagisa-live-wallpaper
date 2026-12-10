@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<timezoneTbl area="Fukuoka">
+	<Jan>
+		<timezone name="earlymorning">
+			<start>721</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1603</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1603</start>
+			<end>1733</end>
+		</timezone>
+		<timezone name="night">
+			<start>1733</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>721</end>
+		</timezone>
+	</Jan>
+	<Feb>
+		<timezone name="earlymorning">
+			<start>702</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1631</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1631</start>
+			<end>1801</end>
+		</timezone>
+		<timezone name="night">
+			<start>1801</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>702</end>
+		</timezone>
+	</Feb>
+	<Mar>
+		<timezone name="earlymorning">
+			<start>627</start>
+			<end>727</end>
+		</timezone>
+		<timezone name="morning">
+			<start>727</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1656</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1656</start>
+			<end>1826</end>
+		</timezone>
+		<timezone name="night">
+			<start>1826</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>627</end>
+		</timezone>
+	</Mar>
+	<Apr>
+		<timezone name="earlymorning">
+			<start>547</start>
+			<end>647</end>
+		</timezone>
+		<timezone name="morning">
+			<start>647</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1719</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1719</start>
+			<end>1849</end>
+		</timezone>
+		<timezone name="night">
+			<start>1849</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>547</end>
+		</timezone>
+	</Apr>
+	<May>
+		<timezone name="earlymorning">
+			<start>518</start>
+			<end>618</end>
+		</timezone>
+		<timezone name="morning">
+			<start>618</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1742</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1742</start>
+			<end>1912</end>
+		</timezone>
+		<timezone name="night">
+			<start>1912</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>518</end>
+		</timezone>
+	</May>
+	<Jun>
+		<timezone name="earlymorning">
+			<start>508</start>
+			<end>608</end>
+		</timezone>
+		<timezone name="morning">
+			<start>608</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1759</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1759</start>
+			<end>1929</end>
+		</timezone>
+		<timezone name="night">
+			<start>1929</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>508</end>
+		</timezone>
+	</Jun>
+	<Jul>
+		<timezone name="earlymorning">
+			<start>520</start>
+			<end>620</end>
+		</timezone>
+		<timezone name="morning">
+			<start>620</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1757</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1757</start>
+			<end>1927</end>
+		</timezone>
+		<timezone name="night">
+			<start>1927</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>520</end>
+		</timezone>
+	</Jul>
+	<Aug>
+		<timezone name="earlymorning">
+			<start>541</start>
+			<end>641</end>
+		</timezone>
+		<timezone name="morning">
+			<start>641</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1733</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1733</start>
+			<end>1903</end>
+		</timezone>
+		<timezone name="night">
+			<start>1903</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>541</end>
+		</timezone>
+	</Aug>
+	<Sep>
+		<timezone name="earlymorning">
+			<start>602</start>
+			<end>702</end>
+		</timezone>
+		<timezone name="morning">
+			<start>702</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1654</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1654</start>
+			<end>1824</end>
+		</timezone>
+		<timezone name="night">
+			<start>1824</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>602</end>
+		</timezone>
+	</Sep>
+	<Oct>
+		<timezone name="earlymorning">
+			<start>624</start>
+			<end>724</end>
+		</timezone>
+		<timezone name="morning">
+			<start>724</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1614</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1614</start>
+			<end>1744</end>
+		</timezone>
+		<timezone name="night">
+			<start>1744</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>624</end>
+		</timezone>
+	</Oct>
+	<Nov>
+		<timezone name="earlymorning">
+			<start>650</start>
+			<end>750</end>
+		</timezone>
+		<timezone name="morning">
+			<start>750</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1546</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1546</start>
+			<end>1716</end>
+		</timezone>
+		<timezone name="night">
+			<start>1716</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>650</end>
+		</timezone>
+	</Nov>
+	<Dec>
+		<timezone name="earlymorning">
+			<start>714</start>
+			<end>800</end>
+		</timezone>
+		<timezone name="noon">
+			<start>800</start>
+			<end>1543</end>
+		</timezone>
+		<timezone name="evening">
+			<start>1543</start>
+			<end>1713</end>
+		</timezone>
+		<timezone name="night">
+			<start>1713</start>
+			<end>2000</end>
+		</timezone>
+		<timezone name="midnight">
+			<start>2000</start>
+			<end>2200</end>
+		</timezone>
+		<timezone name="midnight_2">
+			<start>2200</start>
+			<end>714</end>
+		</timezone>
+	</Dec>
+</timezoneTbl>

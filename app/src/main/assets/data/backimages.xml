@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<backimages>
+	<backimage timezone = "earlymorning">
+		<default>bg001.png</default>
+		<summer>bg001s.png</summer>
+	</backimage>
+
+	<backimage timezone = "morning">
+		<default>bg002.png</default>
+		<summer>bg002s.png</summer>
+	</backimage>
+
+	<backimage timezone = "noon">
+		<default>bg003.png</default>
+		<summer>bg003s.png</summer>
+	</backimage>
+
+	<backimage timezone = "evening">
+		<default>bg004.png</default>
+		<summer>bg004s.png</summer>
+	</backimage>
+
+	<backimage timezone = "night">
+		<default>bg005.png</default>
+	</backimage>
+
+	<backimage timezone = "midnight">
+		<default>bg006.png</default>
+	</backimage>
+
+	<backimage timezone = "midnight_2">
+		<default>bg006.png</default>
+		<indoor>bg007.png</indoor>
+	</backimage>
+
+</backimages>

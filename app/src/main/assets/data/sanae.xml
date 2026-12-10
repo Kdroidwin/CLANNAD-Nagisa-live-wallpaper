@@ -1,0 +1,49 @@
+<character name="sanae">
+	<drawpoint>
+		<x>20</x>
+		<y>180</y>
+	</drawpoint>
+	<imagefolder>sanae</imagefolder>
+	<timezone name="earlymorning">
+		<full>s001a.png</full>
+		<much>s002a.png</much>
+		<little>s003a.png</little>
+		<low>s004a.png</low>
+	</timezone>
+	<timezone name="morning">
+		<full>s001a.png</full>
+		<much>s002a.png</much>
+		<little>s003a.png</little>
+		<low>s004a.png</low>
+	</timezone>
+	<timezone name="noon">
+		<full>s001a.png</full>
+		<much>s002a.png</much>
+		<little>s003a.png</little>
+		<low>s004a.png</low>
+	</timezone>
+	<timezone name="evening">
+		<full>s001b.png</full>
+		<much>s002b.png</much>
+		<little>s003b.png</little>
+		<low>s004b.png</low>
+	</timezone>
+	<timezone name="night">
+		<full>s001c.png</full>
+		<much>s002c.png</much>
+		<little>s003c.png</little>
+		<low>s004c.png</low>
+	</timezone>
+	<timezone name="midnight">
+		<full>s001c.png</full>
+		<much>s002c.png</much>
+		<little>s003c.png</little>
+		<low>s004c.png</low>
+	</timezone>
+	<timezone name="midnight_2">
+		<full>s001a.png</full>
+		<much>s002a.png</much>
+		<little>s003a.png</little>
+		<low>s004a.png</low>
+	</timezone>
+</character>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- デジタル時計で使用する数字画像 -->
+<!-- ファイル名、一つの文字幅、高さを定義 -->
+
+<digitalClock>
+    <!-- ベース画像、その上に重ねる画像 -->
+	<basefile>d002_2.png</basefile>
+	<layerfile>d002_1.png</layerfile>
+
+	<!-- 秒表示なしの場合に使用する数字画像（一番大きい） -->
+	<rect name="high_large_num">
+	    <left>0</left>
+	    <top>0</top>
+	    <width>70</width>
+	    <height>74</height>
+	</rect>
+
+	<rect name="large_num">
+		<left>0</left>
+		<top>74</top>
+		<width>60</width>
+		<height>70</height>
+	</rect>
+	<rect name="colon">
+		<left>600</left>
+		<top>74</top>
+		<width>32</width>
+		<height>70</height>
+	</rect>
+	<rect name="colon_large">
+	    <left>700</left>
+		<top>0</top>
+		<width>60</width>
+		<height>74</height>
+	</rect>
+	<rect name="small_num">
+		<left>0</left>
+		<top>144</top>
+		<width>34</width>
+		<height>70</height>
+	</rect>
+	<rect name="date_num">
+		<left>0</left>
+		<top>214</top>
+		<width>25</width>
+		<height>30</height>
+	</rect>
+	<rect name="date_day">
+		<left>0</left>
+		<top>244</top>
+		<width>90</width>
+		<height>30</height>
+	</rect>
+
+	<!-- 画面表示座標を定義 -->
+	<point name="clock_pos">
+		<x>70</x>
+		<y>82</y>
+	</point>
+	<point name="clock_second_pos">
+		<x>342</x>
+		<y>82</y>
+	</point>
+	<point name="date_num_pos">
+		<x>70</x>
+		<y>152</y>
+	</point>
+	<point name="date_day_pos">
+		<x>320</x>
+		<y>152</y>
+	</point>
+
+	<point name="high_large_clock_pos">
+	    <x>70</x>
+	    <y>78</y>
+	</point>
+
+	<!-- true・・・ステータスバーを高さに含めて、時計のはみ出し計算する -->
+	<!-- false・・・ステータスバーを高さに含めないで、時計のはみ出し計算する -->
+	<isOffsetStatusbar>true</isOffsetStatusbar>
+</digitalClock>

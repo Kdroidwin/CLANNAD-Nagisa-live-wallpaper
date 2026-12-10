@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- アナログ時計で使用する画像 -->
+<!-- 画像のファイル名、秒針、長針、短針、バックフレームのリソース座標、幅と高さを定義 -->
+
+<analogClock>
+	<filename>a001.png</filename>
+	<rect name="frame">
+		<left>0</left>
+		<top>0</top>
+		<width>472</width>
+		<height>200</height>
+	</rect>
+	<rect name="hour">
+		<left>474</left>
+		<top>0</top>
+		<width>9</width>
+		<height>64</height>
+	</rect>
+	<rect name="minute">
+		<left>483</left>
+		<top>0</top>
+		<width>9</width>
+		<height>64</height>
+	</rect>
+	<rect name="second">
+		<left>492</left>
+		<top>0</top>
+		<width>9</width>
+		<height>64</height>
+	</rect>
+	<rect name="center">
+		<left>501</left>
+		<top>0</top>
+		<width>15</width>
+		<height>15</height>
+	</rect>
+
+<!-- 日付表示用数字素材の始めのleft, topと一つの数字の幅と高さ -->
+	<rect name="date_num">
+		<left>0</left>
+		<top>200</top>
+		<width>22</width>
+		<height>24</height>
+	</rect>
+<!-- 曜日素材の始めのleft, topと一つの曜日の幅と高さ -->
+	<rect name="date_day">
+		<left>0</left>
+		<top>224</top>
+		<width>80</width>
+		<height>24</height>
+	</rect>
+
+<!-- 画面表示座標を定義 -->
+	<point name="frame_pos">
+		<x>0</x>
+		<y>0</y>
+	</point>
+	<point name="center_pos">
+		<x>80</x>
+		<y>115</y>
+	</point>
+	<point name="needle_center_pos">
+		<x>87</x>
+		<y>122</y>
+	</point>
+
+	<point name="date_num_pos">
+		<x>152</x>
+		<y>58</y>
+	</point>
+	<point name="date_day_pos">
+		<x>378</x>
+		<y>58</y>
+	</point>
+
+	<!-- true・・・ステータスバーを高さに含めて、時計のはみ出し計算する -->
+	<!-- false・・・ステータスバーを高さに含めないで、時計のはみ出し計算する -->
+	<isOffsetStatusbar>false</isOffsetStatusbar>
+</analogClock>

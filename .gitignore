@@ -1,0 +1,10 @@
+.gradle/
+**/build/
+.local-signing/
+local.properties
+*.apk
+*.keystore
+*.jks
+.idea/
+.DS_Store
+指示.txt

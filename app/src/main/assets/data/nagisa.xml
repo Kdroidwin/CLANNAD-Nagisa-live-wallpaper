@@ -1,0 +1,49 @@
+<character name="nagisa">
+	<drawpoint>
+		<x>65</x>
+		<y>210</y>
+	</drawpoint>
+	<imagefolder>nagisa</imagefolder>
+	<timezone name="earlymorning">
+		<full>n001a.png</full>
+		<much>n002a.png</much>
+		<little>n003a.png</little>
+		<low>n004a.png</low>
+	</timezone>
+	<timezone name="morning">
+		<full>n001a.png</full>
+		<much>n002a.png</much>
+		<little>n003a.png</little>
+		<low>n004a.png</low>
+	</timezone>
+	<timezone name="noon">
+		<full>n001a.png</full>
+		<much>n002a.png</much>
+		<little>n003a.png</little>
+		<low>n004a.png</low>
+	</timezone>
+	<timezone name="evening">
+		<full>n001b.png</full>
+		<much>n002b.png</much>
+		<little>n003b.png</little>
+		<low>n004b.png</low>
+	</timezone>
+	<timezone name="night">
+		<full>n001c.png</full>
+		<much>n002c.png</much>
+		<little>n003c.png</little>
+		<low>n004c.png</low>
+	</timezone>
+	<timezone name="midnight">
+		<full>n001c.png</full>
+		<much>n002c.png</much>
+		<little>n003c.png</little>
+		<low>n004c.png</low>
+	</timezone>
+	<timezone name="midnight_2">
+		<full>n001a.png</full>
+		<much>n002a.png</much>
+		<little>n003a.png</little>
+		<low>n004a.png</low>
+	</timezone>
+</character>
