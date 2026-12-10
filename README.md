@@ -1,23 +1,47 @@
-# CLANNAD「古河渚」ライブ壁紙: Android 17対応
+# CLANNAD「古河渚」ライブ壁紙（Android 17対応）
 
-This project rebuilds the supplied APK's application code for `compileSdk 37` and `targetSdk 37`. It retains the original APK's compiled resources, image/XML assets, settings screens, and Google Play LVL classes, then merges the new Java classes into the original DEX so the APK keeps its original `minSdk 7` compatibility. The original Java/Kotlin source was not available; this repository contains the reconstructed Java implementation and build tooling.
+Android 17 / API 37向けに再構成したライブ壁紙プロジェクトです。アプリ内ではAndroid本体の壁紙を変更せず、同じ描画Rendererでキャラクター・背景・時計を表示します。
 
-## Build
+## このリポジトリに含むもの
 
-Use JDK 17, Android SDK Platform 37, and Build Tools 36.0.0. Create an untracked `local.properties` file with `sdk.dir` set to your Android SDK path, then place the original `jp.co.prot.wallpaper.nagisa.apk` at the project root. The APK is required by the packaging task to preserve the original compiled resources and license library; it is intentionally excluded from this public source repository. With those inputs available, run:
+- 新たに作成・再構成したJavaコード、Manifest、設定画面、ビルド用スクリプト
+- 元APKから抽出した画像・XML素材
+- Android Studio用Gradleプロジェクトと[実機確認レポート](ANDROID17_TEST_REPORT.md)
+
+**元アプリの全ソースコードではありません。** 元のJava/Kotlinプロジェクトは提供されていなかったため、既存ライブラリや画面の一部は元APK内のDEXとして利用しています。ビルド時に`tools/package_legacy_apk.py`が必要な箇所を一時的にSmaliへ逆アセンブルして修正し、再アセンブルします。Smaliファイルや元APKはこのリポジトリに含めていません。したがって、元APKなしではビルドできません。
+
+## ビルド
+
+必要な環境はJDK 17、Android SDK Platform 37、Build Tools 36.0.0です。
+
+1. `local.properties`を作成し、`sdk.dir`にAndroid SDKの場所を設定します。
+2. 元の`jp.co.prot.wallpaper.nagisa.apk`をプロジェクト直下へ配置します。このAPKはライブラリとコンパイル済みリソースを引き継ぐために使います。公開リポジトリには追加しないでください。
+3. 次を実行します。
 
 ```sh
 ./gradlew buildLegacyDebug
 ```
 
-The installable debug APK is written to `app/build/outputs/apk/debug/nagisa-api37-debug.apk`. The packaging step combines the new Manifest and classes with the original compiled resources and DEX, then aligns and signs the APK with a generated local debug key.
+生成APKは`app/build/outputs/apk/debug/nagisa-api37-debug.apk`です。ローカルのdebug鍵で署名するため、新規インストール用です。元の開発者鍵で署名されたインストールへの上書き更新には使えません。
 
-The debug APK can be installed as a fresh install. Android will reject it as an update over an original signed release because the original developer signing key was not supplied.
+## アプリ内ホーム画面
 
-## App-internal home screen
+ランチャーから全画面のアプリ内ホームを開けます。ライブ壁紙とアプリ内画面は共通の`WallpaperRenderer`を使います。キャラクター、背景、時計などの設定は共通Preferencesに保存されます。アプリ内モードから`WallpaperManager.setResource`、`setBitmap`、`setStream`は呼び出しません。「ライブ壁紙」ボタンを選ぶとAndroid標準の壁紙選択画面を開きます。
 
-The launcher opens the app-only Canvas screen. Its `WallpaperRenderer` also serves the registered live wallpaper. Both paths read the legacy default SharedPreferences keys for clock type, color, second hand, city and deep-night character display; the new character, background, scale and position controls are saved to the same preferences used by both renderer entry points. Selecting “ライブ壁紙” opens Android's wallpaper picker. The app does not call `WallpaperManager.setResource`, `setBitmap` or `setStream`.
+## 外部通信・トラッカーの静的確認
 
-## Verification limits
+Javaコードと元APKのDEXを確認した範囲では、Firebase Analytics、Crashlytics、広告SDKなどの一般的な解析・広告SDKは見つかっていません。ただし、外部通信が一切ないという意味ではありません。
 
-The original Java/Kotlin project was not present beside the supplied APK. The new source reuses its XML, bitmap, compiled resources and DEX library. The original black preview and the first reconstructed build's AssetManager startup crash were reproduced and fixed. The fixed bytecode was run on an Android 17/API 37 Xperia: the in-app home and standard wallpaper preview displayed the scene. The preview was closed without setting it as the system wallpaper. The final APK uses a local debug key and cannot update an install signed by the original developer key. See [ANDROID17_TEST_REPORT.md](ANDROID17_TEST_REPORT.md) for test details and remaining runtime checks.
+- Google Playのライセンス確認コードは`ANDROID_ID`をライセンス用IDの生成に利用し、Google Playのライセンスサービスへ確認を依頼します。
+- 元のライセンスライブラリには`sp.v-motto.jp/d/license/...`へのHTTP要求と、製品ID・バージョン・保存済みライセンストークンを含むライセンス用ブラウザー画面があります。これは解析SDKではなくライセンス確認用の処理です。該当URLはHTTPSではありません。
+- APKのManifestに`INTERNET`権限はありません。通常、アプリ自身からのHTTP要求はAndroidにブロックされますが、ライセンス画面からブラウザーを開く処理は別経路です。
+
+これはコードとManifestの静的確認です。実機の通信パケット採取は行っていません。
+
+## Android 17での確認状況
+
+Sony XQ-FS44（Android 17 / API 37）で、アプリ内ホームの起動と標準ライブ壁紙プレビューの描画を確認しました。アプリプロセス停止後からプレビューを起動した場合も確認済みです。実機で「壁紙を設定」は押していないため、適用後の長時間動作、画面回転、長時間メモリ挙動は未検証です。詳細は[実機確認レポート](ANDROID17_TEST_REPORT.md)を参照してください。
+
+## APKリリース
+
+[GitHub Releases](https://github.com/Kdroidwin/CLANNAD-Nagisa-live-wallpaper/releases)からAPKを取得できます。リリースAPKもローカルdebug鍵で署名されており、新規インストール用です。
